@@ -1,0 +1,7 @@
+ase
+numpy
+scipy
+matplotlib
+mace-torch
+chgnet
+dftd4
